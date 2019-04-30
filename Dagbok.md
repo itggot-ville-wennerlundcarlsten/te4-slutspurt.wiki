@@ -8,4 +8,14 @@ fixade så att man kan ladda upp bilder till korresponderande snus.
 hur man laddar upp en bild, sparar den och sen använder den.
 -
 -
+# 26/4
+påbörjade ett ORM med Daniel, kom väl en bit antar jag.
+Lite grundkunskap om ORM.
+Daniel lämnade mig med en kommentar 'vilka kolumner har jag', förstår inte helt varför jag måste veta om alla kolumner.
+ORM.
+# 29/4
+Fortsatte på ORM:et, efter att ominstallerat ruby(ny version), skrev lite kod som jag inte är heltsäker är den bästa lösningen. Men det fungerar så.
+att det tar lång tid för ruby att installera .
+Osäkerhet på hur ORM exakt ska fungera.
+# 30/4
  
