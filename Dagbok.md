@@ -48,4 +48,13 @@ Osäkerhet på hur ORM exakt ska fungera.
 ***
 
 # 30/4
- 
+ ändrade resten av min kod så att ORM:et kunde implementeras i webbsidan. dvs kunna ladda upp en ny snus.
+***
+
+lite om hur PG visar sitt resultat, hur man ska få ut datan på det sätter som man vill ha det.
+***
+
+varför vi använde ORM:et just där vi implementerade det först. Hjälpte mig inte direkt...
+***
+
+ORM
