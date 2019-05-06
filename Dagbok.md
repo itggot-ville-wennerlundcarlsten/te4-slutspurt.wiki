@@ -58,3 +58,42 @@ varför vi använde ORM:et just där vi implementerade det först. Hjälpte mig 
 ***
 
 ORM
+
+# 2/5
+du kan nu skapa en ny användare och logga in, med sinatras sessions. lite problem med session då shotgun verkade starta om servern, men bara att lägga till en secret
+***
+
+återupplärde mig om sessions.
+***
+
+varför shotgun inte fungerade likadant som rerun. Daniel kunde heller inte svara på detta
+***
+
+Förstå skillnaden på shotgun och rerun
+
+# 3/5
+satte upp i18n, fixade det ganska smärtfritt.
+***
+
+basics om i18n (eller aa iallafall rubygemet)
+***
+
+inga tror jag
+***
+
+fixa ett script typ som skriver översättningar för mig, ganska tradigt skrivande.
+
+# 6/5
+du kan nu lägga till ratings, inte ännu se vem som lagt till det.
+***
+
+Datalagring, grafisk och dokument databas.
+***
+ingert
+
+***
+
+vill lära mig mer om vilka tillfällen du ska använda de andra NoSQL typerna.
+***
+
+
