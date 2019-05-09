@@ -96,4 +96,16 @@ ingert
 vill lära mig mer om vilka tillfällen du ska använda de andra NoSQL typerna.
 ***
 
+# 7/5
+satt och pillade med rubocop, försökte ändra dess regler.
+***
+
+
+
+# 8/5
+påbörjade examensarbetet, visste inte riktigt vart jag skulle börja. Och lite osäker om hur min presentation ska se ut.
+
+# 9/5
+fick hjälp av Daniel med rubocop, slutade med att vissa offenses fick stanna kvar. Och fortsatte på examensarbetet. Kom på att jag har ett prime exempel från Guardtools, GTO -> GTOW
+
 
